@@ -1,0 +1,7 @@
+{
+  "name": "MathSolver AI",
+  "description": "A powerful AI-driven mathematics solution app that provides step-by-step explanations for complex problems using Gemini.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}

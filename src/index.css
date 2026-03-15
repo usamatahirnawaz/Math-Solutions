@@ -1,0 +1,46 @@
+@import "tailwindcss";
+@plugin "@tailwindcss/typography";
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap');
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  
+  --color-math-bg: #f8fafc;
+  --color-math-ink: #0f172a;
+  --color-math-accent: #3b82f6;
+}
+
+@layer base {
+  body {
+    @apply bg-math-bg text-math-ink font-sans antialiased;
+  }
+}
+
+.markdown-body {
+  @apply prose prose-slate max-w-none;
+}
+
+.markdown-body h1, .markdown-body h2, .markdown-body h3 {
+  @apply font-semibold text-math-ink mt-6 mb-4;
+}
+
+.markdown-body p {
+  @apply mb-4 leading-relaxed;
+}
+
+.markdown-body code {
+  @apply font-mono bg-slate-100 px-1 rounded text-math-accent;
+}
+
+.markdown-body pre {
+  @apply bg-slate-900 text-slate-100 p-4 rounded-lg overflow-x-auto my-4;
+}
+
+.math-card {
+  @apply bg-white border border-slate-200 rounded-2xl shadow-sm overflow-hidden transition-all duration-200;
+}
+
+.math-card:hover {
+  @apply shadow-md border-slate-300;
+}
